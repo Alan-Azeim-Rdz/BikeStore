@@ -1,0 +1,65 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="container py-5">
+    @* Sección de Bienvenida *@
+    <div class="row mb-5">
+        <div class="col-lg-8 mx-auto text-center">
+            <div class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mb-3 rounded-pill fw-bold">
+                SISTEMA DE GESTIÓN v1.0
+            </div>
+            <h1 class="display-4 fw-bold text-dark mb-3">Panel de Control <span class="text-primary">BikeStore</span></h1>
+            <p class="lead text-muted">Bienvenido al administrador de inventario. Desde aquí puedes gestionar tus productos, marcas y categorías del dataset relacional.</p>
+        </div>
+    </div>
+
+    @* Tarjetas de Acceso Rápido *@
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm p-4 transition-card">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="bg-primary bg-opacity-10 p-3 rounded-3 me-3">
+                        <i class="bi bi-collection-fill text-primary fs-3"></i>
+                    </div>
+                    <h3 class="h5 mb-0 fw-bold">Gestión de Inventario</h3>
+                </div>
+                <p class="text-muted">Explora el catálogo completo de bicicletas. Filtra por marcas, revisa precios y modelos disponibles.</p>
+                <a asp-controller="Bikes" asp-action="Index" class="btn btn-primary mt-auto w-100 py-2 fw-semibold">
+                    Ir al Catálogo <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm p-4 transition-card">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="bg-success bg-opacity-10 p-3 rounded-3 me-3">
+                        <i class="bi bi-bar-chart-fill text-success fs-3"></i>
+                    </div>
+                    <h3 class="h5 mb-0 fw-bold">Reportes y Datos</h3>
+                </div>
+                <p class="text-muted">Visualiza las estadísticas del dataset de Kaggle. Revisa la distribución de categorías y marcas más populares.</p>
+                <button class="btn btn-outline-success mt-auto w-100 py-2 fw-semibold" disabled>
+                    Próximamente <i class="bi bi-lock-fill ms-2"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .transition-card {
+        transition: all 0.3s ease;
+        border-radius: 16px;
+    }
+
+        .transition-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 1rem 3rem rgba(0,0,0,.1) !important;
+        }
+
+    .display-4 {
+        letter-spacing: -1px;
+    }
+</style>
